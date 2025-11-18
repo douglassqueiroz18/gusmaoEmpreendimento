@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gusmão Empreendimentos - CRECI:0735 J</title>
+
+    <style>
+        :root {
+            --azul-gusmao: #00bfff;
+            --fundo-escuro: #0f172a;
+            --fundo-gradiente: linear-gradient(135deg, #0f172a 0%, #1e293b 70%, #00bfff 140%);
+            --zap: #25d366;
+            --instagram: #e1306c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            background: var(--fundo-gradiente);
+            background-attachment: fixed;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            padding: 30px 15px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image: url("WhatsApp Image 2025-11-18 at 10.47.28.jpeg");
+            background-size: 80%;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0.05;
+            filter: grayscale(100%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        header { margin-bottom: 30px; }
+
+        .logo {
+            width: 220px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--azul-gusmao);
+            text-shadow: 0 0 10px rgba(0, 191, 255, 0.5);
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 18px;
+            opacity: 0.8;
+            letter-spacing: 1.5px;
+        }
+
+        .box {
+            background: rgba(0, 191, 255, 0.12);
+            border: 1px solid rgba(0, 191, 255, 0.3);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px auto;
+            width: 100%;
+            max-width: 500px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .box h3 {
+            font-size: 20px;
+            color: var(--azul-gusmao);
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: block;
+            width: 90%;
+            max-width: 350px;
+            padding: 15px 22px;
+            border-radius: 10px;
+            margin: 15px auto;
+            font-weight: 700;
+            text-decoration: none;
+            transition: .3s;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        .btn-instagram { background: var(--instagram); color: white; }
+        .btn-zap { background: var(--zap); color: white; }
+        .btn-localizacao {
+            background: var(--azul-gusmao);
+            color: var(--fundo-escuro);
+            border: 2px solid var(--azul-gusmao);
+        }
+        .btn-localizacao:hover { background: white; color: black; }
+
+        .footer {
+            font-size: 12px;
+            opacity: 0.7;
+            margin-top: auto;
+            padding: 10px;
+        }
+
+        .virtualnfc-btn {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 6px 14px;
+            font-size: 13px;
+            color: var(--azul-gusmao);
+            border: 1px solid var(--azul-gusmao);
+            border-radius: 6px;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .virtualnfc-btn:hover {
+            background: rgba(0, 191, 255, 0.12);
+            border-color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="WhatsApp Image 2025-11-18 at 10.47.28.jpeg" class="logo" alt="Logo Gusmão Empreendimentos">
+        <h1>Gusmão Empreendimentos</h1>
+        <h2>CRECI: 0735 J</h2>
+    </header>
+
+    <div class="box">
+        <h3>Nossos Contatos</h3>
+
+        <a class="btn btn-instagram" href="https://www.instagram.com/gusmaoempreendimentos?igsh=MXZpNmowY2VjdWI1dw==" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+
+        <a class="btn btn-zap" href="https://wa.me/5567984670146" target="_blank" rel="noopener noreferrer">💬 WhatsApp (67) 98467-0146</a>
+
+        <a class="btn btn-localizacao" href="https://maps.app.goo.gl/tjmWbjEbI03No5n2Q" target="_blank" rel="noopener noreferrer">📍 Ver Localização</a>
+    </div>
+
+    <div class="footer">
+        <p>Encontrado com um toque via Virtual NFC</p>
+        <a href="https://wa.me/5567991846759" target="_blank" class="virtualnfc-btn" rel="noopener noreferrer">🚀 Falar com VirtualNFC</a>
+    </div>
+
+</body>
+</html>
